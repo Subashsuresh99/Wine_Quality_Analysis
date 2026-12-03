@@ -24,7 +24,7 @@ The dataset contains **6,497 observations** (1,599 red and 4,898 white wines) wi
 
 ---
 
-## 📊 Methods & Models
+## Reported methods and results
 
 | Task  | Method / Technique                                   | Key Outcome                                                                                                        |
 | ----- | ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
@@ -45,52 +45,22 @@ The dataset contains **6,497 observations** (1,599 red and 4,898 white wines) wi
 
 ---
 
-## 📂 Project Structure
+## Project files
 
-```
-├── data/
-│   └── wine.csv
-├── scripts/
-│   └── wine_analysis.R
-├── outputs/
-│   ├── figures/
-│   ├── tables/
-│   └── results/
-├── report/
-│   └── wine_quality_report.pdf
-└── README.md
+- [Analysis report (PDF)](wine_analysis_report.pdf)
+- [LaTeX source](wine_analysis_report.tex)
+- [Saved figures](Images/)
+
+## Reproducing the analysis
+
+```bash
+git clone https://github.com/Subashsuresh99/Wine_Quality_Analysis.git
+cd Wine_Quality_Analysis
 ```
 
----
+This checkout contains the report and saved outputs, not the standalone R script or raw dataset. The methods and reported results are documented in the report. To rerun the analysis, the original R source and data must be added.
 
-## ⚙️ How to Run
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/<your-username>/wine-quality-analysis.git
-   cd wine-quality-analysis
-   ```
-
-2. Open `wine_analysis.R` in RStudio or VSCode with R extension.
-
-3. Install dependencies:
-
-   ```R
-   install.packages(c("ggplot2","dplyr","tidyr","psych","mosaic",
-                      "e1071","car","caret","pROC","GGally",
-                      "factoextra","FactoMineR","lmtest"))
-   ```
-
-4. Run the script step by step or execute all chunks:
-
-   ```R
-   source("scripts/wine_analysis.R")
-   ```
-
-5. Results (figures, tables, and summaries) will appear in the console and `outputs/` folder.
-
----
+![Random forest ROC curve](Images/roc_task4_good_bad.png)
 
 ## 📈 Key Insights
 
@@ -120,7 +90,7 @@ R Core Team (2024). *R: A language and environment for statistical computing.*
 
 ## 👥 Authors
 
-* **Subash Karapparambu Suresh Kumar** — Matr.-Nr.: 7026794
+* **Subash Karapparambu Suresh Kumar**
 
 ---
 
